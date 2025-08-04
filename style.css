@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.header-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+}
+
+
+
+
+.header-link {
+    font-family: Open Sans;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: black;
+
+
+    &:hover {
+        transition: 300ms all ease;
+        color: #DE2E54;
+    }
+
+
+}
+
+.header-btn {
+    border: 2px solid #DE2E54;
+    column-rule: #DE2E54;
+    padding: 12px 0;
+    background-color: transparent;
+    width: 189px;
+    border-radius: 20px;
+
+    &:hover {
+        transition: 300ms all ease;
+        background-color: #DE2E54;
+        color: #fff;
+    }
+}
+
+.hero {
+    position: relative;
+    background: url(./img/bg.png) no-repeat center center/cover;
+    height: 533px;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+}
+
+.overlay {
+    max-width: 600px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-left: 4px solid deeppink;
+}
+
+.overlay h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.overlay button {
+    background: deeppink;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.doctor {
+    position: absolute;
+    right: 5%;
+    bottom: 0;
+    height: 100%;
+}
+
+.services {
+    padding: 50px 5%;
+    background: white;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.service-box {
+    display: flex;
+    justify-content: center;
+    width: 864px;
+    gap: 64px;
+    text-align: center;
+}
+
+
+.service-box img {
+    width: 300px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.service-box h3 {
+    margin-bottom: 10px;
+}
+
+.contact {
+    background: #1cc5c5;
+    padding: 50px 5%;
+    text-align: center;
+    color: white;
+}
+
+.contact h2 {
+    margin-bottom: 30px;
+}
+
+.contact-content {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 500px;
+}
+
+form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 10px;
+    background: #6400ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    background: #000;
+    color: white;
+    padding: 20px 5%;
+}
+
+footer a {
+    color: red;
+    margin-left: 15px;
+    text-decoration: none;
+}
